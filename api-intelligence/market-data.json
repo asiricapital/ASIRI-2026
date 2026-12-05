@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T18:19:20.797652+00:00",
+  "generatedAt": "2026-12-05T00:35:12.514763+00:00",
   "source": {
     "name": "yfinance",
     "version": "1.5.1",
@@ -12,26 +12,26 @@
       "symbol": "AAPL",
       "currency": "USD",
       "latestDate": "2026-12-04",
-      "latestClose": 346.4,
+      "latestClose": 345.87,
       "previousClose": 346.85,
-      "change": -0.45,
-      "changePercent": -0.13,
-      "volume": 15096437,
+      "change": -0.98,
+      "changePercent": -0.28,
+      "volume": 33524654,
       "high20": 360.83,
       "low20": 338.3,
-      "sma20": 351.196,
-      "sma50": 344.7078,
-      "rsi14": 47.38,
-      "avgVolume20": 41500282,
+      "sma20": 351.1695,
+      "sma50": 344.6972,
+      "rsi14": 46.86,
+      "avgVolume20": 42423388,
       "quality": {
         "score": 100.0,
-        "rows": 128,
+        "rows": 127,
         "nullCells": 0,
         "duplicateDatesRemoved": 0,
         "invalidOhlcRows": 0,
         "nonpositiveCloseRows": 0,
         "negativeVolumeRows": 0,
-        "staleDays": 0
+        "staleDays": 1
       },
       "sessions": [
         {
@@ -264,15 +264,15 @@
           "high": 349.49,
           "low": 343.72,
           "close": 346.85,
-          "volume": 33510000
+          "volume": 33543900
         },
         {
           "date": "2026-12-04",
           "open": 349.68,
           "high": 350.9199,
-          "low": 346.18,
-          "close": 346.4,
-          "volume": 15096437
+          "low": 344.27,
+          "close": 345.87,
+          "volume": 33524654
         }
       ]
     },
@@ -280,26 +280,26 @@
       "symbol": "MSFT",
       "currency": "USD",
       "latestDate": "2026-12-04",
-      "latestClose": 449.5,
+      "latestClose": 450.0,
       "previousClose": 467.11,
-      "change": -17.61,
-      "changePercent": -3.77,
-      "volume": 13529740,
+      "change": -17.11,
+      "changePercent": -3.66,
+      "volume": 27915997,
       "high20": 548.28,
-      "low20": 448.7,
-      "sma20": 500.976,
-      "sma50": 516.7312,
-      "rsi14": 26.93,
-      "avgVolume20": 26705642,
+      "low20": 446.2,
+      "sma20": 501.001,
+      "sma50": 516.7412,
+      "rsi14": 27.05,
+      "avgVolume20": 27426420,
       "quality": {
         "score": 100.0,
-        "rows": 128,
+        "rows": 127,
         "nullCells": 0,
         "duplicateDatesRemoved": 0,
         "invalidOhlcRows": 0,
         "nonpositiveCloseRows": 0,
         "negativeVolumeRows": 0,
-        "staleDays": 0
+        "staleDays": 1
       },
       "sessions": [
         {
@@ -532,15 +532,15 @@
           "high": 470.31,
           "low": 465.51,
           "close": 467.11,
-          "volume": 20373000
+          "volume": 20402300
         },
         {
           "date": "2026-12-04",
           "open": 457.95,
           "high": 459.16,
-          "low": 448.7,
-          "close": 449.5,
-          "volume": 13529740
+          "low": 446.2,
+          "close": 450.0,
+          "volume": 27915997
         }
       ]
     },
@@ -548,26 +548,26 @@
       "symbol": "SPY",
       "currency": "USD",
       "latestDate": "2026-12-04",
-      "latestClose": 728.335,
+      "latestClose": 728.08,
       "previousClose": 739.18,
-      "change": -10.845,
-      "changePercent": -1.47,
-      "volume": 25089667,
+      "change": -11.1,
+      "changePercent": -1.5,
+      "volume": 52721220,
       "high20": 763.04,
       "low20": 686.75,
-      "sma20": 734.0952,
-      "sma50": 753.8989,
-      "rsi14": 44.84,
-      "avgVolume20": 57526493,
+      "sma20": 734.0825,
+      "sma50": 753.8938,
+      "rsi14": 44.75,
+      "avgVolume20": 58913831,
       "quality": {
         "score": 100.0,
-        "rows": 128,
+        "rows": 127,
         "nullCells": 0,
         "duplicateDatesRemoved": 0,
         "invalidOhlcRows": 0,
         "nonpositiveCloseRows": 0,
         "negativeVolumeRows": 0,
-        "staleDays": 0
+        "staleDays": 1
       },
       "sessions": [
         {
@@ -800,15 +800,15 @@
           "high": 740.74,
           "low": 732.98,
           "close": 739.18,
-          "volume": 36654300
+          "volume": 36769500
         },
         {
           "date": "2026-12-04",
           "open": 734.11,
           "high": 736.2,
-          "low": 727.45,
-          "close": 728.335,
-          "volume": 25089667
+          "low": 725.665,
+          "close": 728.08,
+          "volume": 52721220
         }
       ]
     },
@@ -816,26 +816,26 @@
       "symbol": "PLUG",
       "currency": "USD",
       "latestDate": "2026-12-04",
-      "latestClose": 1.21,
+      "latestClose": 1.215,
       "previousClose": 1.24,
-      "change": -0.03,
-      "changePercent": -2.42,
-      "volume": 30843665,
+      "change": -0.025,
+      "changePercent": -2.02,
+      "volume": 50044891,
       "high20": 1.53,
       "low20": 0.83,
-      "sma20": 1.164,
-      "sma50": 1.413,
-      "rsi14": 48.34,
-      "avgVolume20": 70906598,
+      "sma20": 1.1643,
+      "sma50": 1.4131,
+      "rsi14": 48.66,
+      "avgVolume20": 71873335,
       "quality": {
         "score": 100.0,
-        "rows": 128,
+        "rows": 127,
         "nullCells": 0,
         "duplicateDatesRemoved": 0,
         "invalidOhlcRows": 0,
         "nonpositiveCloseRows": 0,
         "negativeVolumeRows": 0,
-        "staleDays": 0
+        "staleDays": 1
       },
       "sessions": [
         {
@@ -1068,15 +1068,15 @@
           "high": 1.32,
           "low": 1.2,
           "close": 1.24,
-          "volume": 67818800
+          "volume": 67952300
         },
         {
           "date": "2026-12-04",
           "open": 1.23,
           "high": 1.24,
           "low": 1.18,
-          "close": 1.21,
-          "volume": 30843665
+          "close": 1.215,
+          "volume": 50044891
         }
       ]
     },
@@ -1084,26 +1084,26 @@
       "symbol": "CRDL",
       "currency": "USD",
       "latestDate": "2026-12-04",
-      "latestClose": 0.8819,
+      "latestClose": 0.901,
       "previousClose": 0.91,
-      "change": -0.0281,
-      "changePercent": -3.09,
-      "volume": 79636,
+      "change": -0.009,
+      "changePercent": -0.99,
+      "volume": 139881,
       "high20": 1.07,
       "low20": 0.807,
-      "sma20": 0.9454,
-      "sma50": 1.1261,
-      "rsi14": 36.11,
-      "avgVolume20": 379217,
+      "sma20": 0.9463,
+      "sma50": 1.1265,
+      "rsi14": 37.74,
+      "avgVolume20": 382229,
       "quality": {
         "score": 100.0,
-        "rows": 128,
+        "rows": 127,
         "nullCells": 0,
         "duplicateDatesRemoved": 0,
         "invalidOhlcRows": 0,
         "nonpositiveCloseRows": 0,
         "negativeVolumeRows": 0,
-        "staleDays": 0
+        "staleDays": 1
       },
       "sessions": [
         {
@@ -1342,9 +1342,9 @@
           "date": "2026-12-04",
           "open": 0.9116,
           "high": 0.919,
-          "low": 0.88,
-          "close": 0.8819,
-          "volume": 79636
+          "low": 0.8742,
+          "close": 0.901,
+          "volume": 139881
         }
       ]
     },
@@ -1352,26 +1352,26 @@
       "symbol": "ADMA",
       "currency": "USD",
       "latestDate": "2026-12-04",
-      "latestClose": 13.02,
+      "latestClose": 12.97,
       "previousClose": 13.14,
-      "change": -0.12,
-      "changePercent": -0.91,
-      "volume": 438612,
+      "change": -0.17,
+      "changePercent": -1.29,
+      "volume": 1310422,
       "high20": 14.5,
       "low20": 12.481,
-      "sma20": 13.378,
-      "sma50": 11.7507,
-      "rsi14": 52.38,
-      "avgVolume20": 3002366,
+      "sma20": 13.3755,
+      "sma50": 11.7497,
+      "rsi14": 51.76,
+      "avgVolume20": 3045956,
       "quality": {
         "score": 100.0,
-        "rows": 128,
+        "rows": 127,
         "nullCells": 0,
         "duplicateDatesRemoved": 0,
         "invalidOhlcRows": 0,
         "nonpositiveCloseRows": 0,
         "negativeVolumeRows": 0,
-        "staleDays": 0
+        "staleDays": 1
       },
       "sessions": [
         {
@@ -1610,9 +1610,9 @@
           "date": "2026-12-04",
           "open": 13.29,
           "high": 13.4599,
-          "low": 13.01,
-          "close": 13.02,
-          "volume": 438612
+          "low": 12.9202,
+          "close": 12.97,
+          "volume": 1310422
         }
       ]
     },
@@ -1624,22 +1624,22 @@
       "previousClose": 19.41,
       "change": 0.12,
       "changePercent": 0.62,
-      "volume": 370531,
+      "volume": 949003,
       "high20": 19.97,
       "low20": 15.623,
       "sma20": 17.5675,
       "sma50": 16.433,
-      "rsi14": 69.55,
-      "avgVolume20": 1905557,
+      "rsi14": 69.54,
+      "avgVolume20": 1934480,
       "quality": {
         "score": 100.0,
-        "rows": 128,
+        "rows": 127,
         "nullCells": 0,
         "duplicateDatesRemoved": 0,
         "invalidOhlcRows": 0,
         "nonpositiveCloseRows": 0,
         "negativeVolumeRows": 0,
-        "staleDays": 0
+        "staleDays": 1
       },
       "sessions": [
         {
@@ -1878,9 +1878,9 @@
           "date": "2026-12-04",
           "open": 19.41,
           "high": 19.96,
-          "low": 19.31,
+          "low": 19.27,
           "close": 19.53,
-          "volume": 370531
+          "volume": 949003
         }
       ]
     }

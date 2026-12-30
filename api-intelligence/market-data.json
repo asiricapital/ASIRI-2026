@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T00:33:09.295014+00:00",
+  "generatedAt": "2026-12-30T06:23:51.734136+00:00",
   "source": {
     "name": "yfinance",
     "version": "1.5.1",
@@ -16,13 +16,13 @@
       "previousClose": 343.76,
       "change": -0.36,
       "changePercent": -0.1,
-      "volume": 20554218,
+      "volume": 20664300,
       "high20": 354.7,
       "low20": 323.2,
       "sma20": 342.147,
       "sma50": 345.7226,
       "rsi14": 50.59,
-      "avgVolume20": 41100826,
+      "avgVolume20": 41106330,
       "quality": {
         "score": 100.0,
         "rows": 127,
@@ -269,10 +269,10 @@
         {
           "date": "2026-12-29",
           "open": 344.31,
-          "high": 345.17,
+          "high": 345.18,
           "low": 341.63,
           "close": 343.4,
-          "volume": 20554218
+          "volume": 20664300
         }
       ]
     },
@@ -284,13 +284,13 @@
       "previousClose": 463.73,
       "change": -1.89,
       "changePercent": -0.41,
-      "volume": 11717714,
+      "volume": 11737300,
       "high20": 484.8,
       "low20": 418.67,
       "sma20": 453.9075,
       "sma50": 492.7964,
       "rsi14": 47.49,
-      "avgVolume20": 25601646,
+      "avgVolume20": 25602625,
       "quality": {
         "score": 100.0,
         "rows": 127,
@@ -536,11 +536,11 @@
         },
         {
           "date": "2026-12-29",
-          "open": 465.1625,
-          "high": 465.27,
+          "open": 465.3,
+          "high": 465.3,
           "low": 459.31,
           "close": 461.84,
-          "volume": 11717714
+          "volume": 11737300
         }
       ]
     },
@@ -552,13 +552,13 @@
       "previousClose": 738.58,
       "change": -2.31,
       "changePercent": -0.31,
-      "volume": 32443527,
+      "volume": 32702900,
       "high20": 741.32,
       "low20": 687.76,
       "sma20": 723.1295,
       "sma50": 737.406,
       "rsi14": 54.54,
-      "avgVolume20": 50747026,
+      "avgVolume20": 50759995,
       "quality": {
         "score": 100.0,
         "rows": 127,
@@ -808,7 +808,7 @@
           "high": 738.67,
           "low": 734.55,
           "close": 736.27,
-          "volume": 32443527
+          "volume": 32702900
         }
       ]
     },
@@ -820,13 +820,13 @@
       "previousClose": 1.08,
       "change": -0.01,
       "changePercent": -0.93,
-      "volume": 61198595,
+      "volume": 61271200,
       "high20": 1.32,
       "low20": 0.97,
       "sma20": 1.1085,
       "sma50": 1.2016,
       "rsi14": 43.64,
-      "avgVolume20": 57760605,
+      "avgVolume20": 57764235,
       "quality": {
         "score": 100.0,
         "rows": 127,
@@ -1076,7 +1076,7 @@
           "high": 1.15,
           "low": 1.06,
           "close": 1.07,
-          "volume": 61198595
+          "volume": 61271200
         }
       ]
     },
@@ -1088,13 +1088,13 @@
       "previousClose": 0.76,
       "change": -0.01,
       "changePercent": -1.32,
-      "volume": 226419,
+      "volume": 406500,
       "high20": 0.97,
       "low20": 0.701,
       "sma20": 0.8259,
       "sma50": 0.9437,
       "rsi14": 35.41,
-      "avgVolume20": 452486,
+      "avgVolume20": 461490,
       "quality": {
         "score": 100.0,
         "rows": 127,
@@ -1341,10 +1341,10 @@
         {
           "date": "2026-12-29",
           "open": 0.783,
-          "high": 0.7923,
+          "high": 0.799,
           "low": 0.73,
           "close": 0.75,
-          "volume": 226419
+          "volume": 406500
         }
       ]
     },
@@ -1356,7 +1356,7 @@
       "previousClose": 13.45,
       "change": 0.09,
       "changePercent": 0.67,
-      "volume": 1261602,
+      "volume": 1261600,
       "high20": 13.94,
       "low20": 12.155,
       "sma20": 12.9955,
@@ -1608,11 +1608,11 @@
         },
         {
           "date": "2026-12-29",
-          "open": 13.42,
+          "open": 13.3,
           "high": 13.59,
           "low": 13.3,
           "close": 13.54,
-          "volume": 1261602
+          "volume": 1261600
         }
       ]
     },
@@ -1624,13 +1624,13 @@
       "previousClose": 18.91,
       "change": 0.32,
       "changePercent": 1.69,
-      "volume": 874556,
+      "volume": 874600,
       "high20": 20.545,
       "low20": 17.22,
       "sma20": 19.1375,
       "sma50": 17.823,
       "rsi14": 57.0,
-      "avgVolume20": 2081818,
+      "avgVolume20": 2081820,
       "quality": {
         "score": 100.0,
         "rows": 127,
@@ -1880,7 +1880,7 @@
           "high": 19.28,
           "low": 18.88,
           "close": 19.23,
-          "volume": 874556
+          "volume": 874600
         }
       ]
     }
